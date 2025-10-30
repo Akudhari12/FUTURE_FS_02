@@ -3,9 +3,6 @@
 A Ecommerce Website made with React.js Framework.
 
 
-## Demo
-
-https://reactjs-ecommerce-app.vercel.app/
 
 ## Features
 
@@ -24,13 +21,13 @@ https://reactjs-ecommerce-app.vercel.app/
 Clone the project
 
 ```bash
-  git clone https://github.com/ssahibsingh/React_E-Commerce
+  git clone https://github.com/phanip12/FUTURE_FS_02
 ```
 
 Go to the project directory
 
 ```bash
-  cd React_E-Commerce
+  cd FUTURE_FS_02
 ```
 
 Install dependencies
@@ -60,8 +57,5 @@ Contributions are always welcome!
 Just raise an issue, we will discuss it.
 
 
-## Feedback
-
-If you have any feedback, please reach out to me [here](https://ssahibsingh.github.io/#contact)
 
 
